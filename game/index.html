@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Bay Grand Prix — a festival kart racer</title>
+<meta name="description" content="Race 8 karts around a lantern-lit harbour boardwalk: drift boosts, firework rockets, ink slicks, bubble shields and a sandbar shortcut.">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #0b0e2a radial-gradient(1200px 700px at 50% 30%, #2a2160 0%, #0b0e2a 70%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #fff6e3;
+    overflow: hidden;
+  }
+  #frame {
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 3px rgba(255, 201, 77, 0.35);
+    border-radius: 14px;
+    line-height: 0;
+  }
+  canvas {
+    width: min(1280px, 98vw);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 14px;
+    background: #141b4d;
+  }
+  #hint {
+    margin-top: 12px;
+    font-size: 15px;
+    color: rgba(255, 246, 227, 0.78);
+    text-align: center;
+  }
+  #hint b { color: #ffc94d; font-weight: 700; }
+</style>
+</head>
+<body>
+  <div id="frame"><canvas id="game" width="1280" height="720"></canvas></div>
+  <p id="hint"><b>Enter</b> race &nbsp;·&nbsp; <b>↑↓←→</b> drive &nbsp;·&nbsp; <b>Shift</b> drift &nbsp;·&nbsp; <b>E</b> use item &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> mute</p>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
